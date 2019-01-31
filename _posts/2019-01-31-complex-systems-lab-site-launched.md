@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: post_notes
 title: "Complex Systems Lab, Launches Site"
 date: 2019-01-31
 ---
