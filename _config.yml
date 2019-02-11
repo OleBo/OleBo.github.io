@@ -1,7 +1,14 @@
 name: Complex Systems Lab
 markdown: kramdown
 permalink: /blog/:year/:month/:day/:title
+
+githubcontributions:
+  username: olebo # Github username
+  page_limit: 3 # Number of pages of data to grab from Github
+  cache: 300 # Number of seconds to cache the data file
+  
 plugins:
   - jekyll-sitemap
   - jekyll-gist
   - jekyll-avatar
+  - jekyll-github-contributions
