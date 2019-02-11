@@ -12,3 +12,4 @@ plugins:
   - jekyll-gist
   - jekyll-avatar
   - jekyll-github-contributions
+  - jekyll-github
