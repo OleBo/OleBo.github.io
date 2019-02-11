@@ -1,1 +1,1 @@
-jekyll-github-contributions
+gem 'jekyll-github-contributions'
