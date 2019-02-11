@@ -5,19 +5,5 @@ title: Complex Systems Lab
 <div class="blurb">
 	<h1>Hi there, I'm Olaf Bochmann!</h1>
 	
-	{% assign productionReady = '' | split: '' %}
-        {% assign experimental = '' | split: '' %}
-
-        {% for repository in site.github.public_repositories %}
-        {% assign category = repository.description | split: "Category:" | last %}
-        {% assign repoName = repository.name | split: '@@@' %}
-        {% if category == "Production-Ready" %}
-        {% assign productionReady = productionReady | concat: repoName %}
-        {% endif %}
-        {% if category == "Experimental" %}
-        {% assign experimental = experimental | concat: repoName %}
-        {% endif %}
-        {% endfor %}
-	
 	<p>Olaf Bochmann is a PhD in complex systems and holds a Master in engineering. He has research and industrial experiences in projects like machine learning, big data, mathematical and computational modelling of financial risk and electricity grids. <a href="/about">Read more about me...</a></p>
 </div><!-- /.blurb -->
