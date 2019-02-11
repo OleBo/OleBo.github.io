@@ -15,3 +15,5 @@ We've started with generating a graph with matplotlib's default style. We then b
 * We removed the default legend, and added colored labels.
 * We removed the default legend, and added colored labels.
 We made a series of other small adjustments: customizing the tick labels, bolding the horizontal line at y = 0, adding a vertical grid line near the tick labels, removing the label of the x-axis, and increasing the lateral margins of the y-axis.
+
+{% gist 3eb573e983c8c9b213fd18ff18be0b1d visualizationmatplotlibpandas.ipynb %}
