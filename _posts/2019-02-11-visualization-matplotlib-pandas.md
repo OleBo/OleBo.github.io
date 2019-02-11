@@ -1,7 +1,7 @@
 ---
 layout: post_notes
 title: "Visualization with Matplotlib and Pandas"
-date: 2019-01-11
+date: 2019-02-11
 ---
 We created a jupyter [notebook gist](https://gist.github.com/OleBo/3eb573e983c8c9b213fd18ff18be0b1d) to demonstrate visual attractive data plots.  
 
