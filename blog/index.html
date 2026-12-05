@@ -1,11 +1,18 @@
 ---
 layout: default
-title: Complex Systems Lab's Blog
+title: Journal
+description: Writing and notes by Olaf Bochmann.
 ---
-	<h1>{{ page.title }}</h1>
-	<ul class="posts">
-
-	  {% for post in site.posts %}
-	    <li><span>{{ post.date | date_to_string }}</span> » <a href="{{ post.url }}" title="{{ post.title }}">{{ post.title }}</a></li>
-	  {% endfor %}
-	</ul>
+<section class="page-hero">
+  <p class="eyebrow">Journal</p>
+  <h1>Notes on data, systems,<br>and computation.</h1>
+</section>
+<section class="blog-list">
+  {% for post in site.posts %}
+  <a class="blog-row" href="{{ post.url }}">
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d %b %Y" }}</time>
+    <h2>{{ post.title }}</h2>
+    <span aria-hidden="true">↗</span>
+  </a>
+  {% endfor %}
+</section>
